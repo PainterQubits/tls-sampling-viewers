@@ -4,7 +4,7 @@ The Palace electrostatic solution of the mergemon (job 5891, on the mesh of job 
 
 ## Open it
 
-1. Download `mergemon_viewer.zip` from the Releases page and unzip the whole folder. It does not run from inside the zip or from a cloud preview.
+1. Download `mergemon_viewer.zip` from the [Releases page](https://github.com/PainterQubits/tls-sampling-viewers/releases/latest) and unzip the whole folder. It does not run from inside the zip or from a cloud preview.
 2. Double-click `index.html`. Nothing to install, no internet needed.
 3. If the page stays empty, use a recent Safari, Chrome, Edge or Firefox.
 

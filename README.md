@@ -6,7 +6,7 @@ Two interactive 3D viewers that run in a browser from disk. Each shows the elect
 
 ## Get a viewer
 
-Both are on the [Releases page](../../releases/latest).
+Both are on the [Releases page](https://github.com/PainterQubits/tls-sampling-viewers/releases/latest).
 
 | Viewer | File | Download | Unpacked |
 |---|---|---|---|
